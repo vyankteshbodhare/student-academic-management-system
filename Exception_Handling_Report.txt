@@ -1,0 +1,6 @@
+Exception Handling Report - Unit 4 OOP Project
+1. Invalid marks or attendance (<0, >100, or non-numeric): Raises ValueError; caught in main() so execution continues.
+2. Missing student roll number or unenrolled subject: Raises KeyError; caught cleanly without crashing.
+3. Duplicate roll number or blank roll number: Raises ValueError; caught cleanly.
+4. Missing CSV files on startup or load: Raises FileNotFoundError; handled gracefully.
+5. Invalid menu choice: Prompts user to enter a number from 1 to 9.

@@ -1,0 +1,31 @@
+CLASS Student INHERITS Person:
+    CONSTRUCTOR(roll_no, name, dept):
+        CALL super(name, dept)
+        SET private roll_number = roll_no
+        INIT subjects dict, examination obj, attendance obj
+
+    METHOD enter_mark(sub_code, score):
+        IF sub_code NOT IN subjects: RAISE KeyError
+        IF score < 0 OR score > 100: RAISE ValueError
+        SAVE score IN examination
+
+    METHOD record_attendance(sub_code, pct):
+        IF sub_code NOT IN subjects: RAISE KeyError
+        IF pct < 0 OR pct > 100: RAISE ValueError
+        SAVE pct IN attendance
+
+    METHOD display_report():
+        COMPUTE avg_marks, grade, avg_attendance
+        RETURN formatted report string
+
+CLASS AcademicSystem:
+    METHOD add_student(roll_no, name, dept):
+        IF roll_no EXISTS: RAISE ValueError
+        CREATE Student AND ADD TO _students
+
+    METHOD save_to_files():
+        WRITE students.csv, marks.csv, attendance.csv
+
+    METHOD load_from_files():
+        IF students.csv MISSING: RAISE FileNotFoundError
+        REBUILD Student objects, subjects, marks, and attendance

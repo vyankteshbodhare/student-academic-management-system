@@ -1,0 +1,5 @@
+SANJIVANI UNIVERSITY - OOP ACADEMIC REPORT
+Generated: 2026-11-28 21:07:17
+Roll No: 1285 | Name: Jackk | Dept: AIML
+Average Marks: 95.0 | Grade: A+ | Average Attendance: 98.0%
+  - CS109 - PYTHON (4 cr): Marks=95.0/100, Attendance=98.0%

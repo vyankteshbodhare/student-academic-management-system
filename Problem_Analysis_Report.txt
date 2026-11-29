@@ -1,0 +1,5 @@
+Problem Analysis Report - Student Academic Management System (OOP)
+Objective: Convert student record, subject enrollment, marks, and attendance workflows into a modular object-oriented system with CSV/TXT persistence and exception handling.
+Core Entities: AcademicEntity (abstract base), Person (base class), Student (inherits Person), Subject, AttendanceRecord, Examination, and AcademicSystem (manager).
+Inputs: Roll number, name, department, subject details, marks (0-100), attendance (0-100), and menu options.
+Outputs: Console reports, calculated averages and grades, generated TXT report cards, and persisted CSV files (students.csv, marks.csv, attendance.csv).

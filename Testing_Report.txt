@@ -1,0 +1,5 @@
+Testing Report - Unit 4 OOP Project
+1. Functional testing: Added student (option 1), entered marks & attendance (option 5), searched report (option 2), updated info (option 3), generated TXT report (option 6), and deleted student (option 4).
+2. File handling testing: Saved to CSV (option 7), exited (option 9), restarted to verify automatic CSV loading, and checked generated report_<roll>.txt.
+3. Exception testing: Tested marks like -10 or 120, missing roll numbers, non-existent CSV on first run, and invalid menu inputs.
+4. User testing: Verified menu prompts and polymorphic display_report() output across objects.
